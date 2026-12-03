@@ -1,8 +1,10 @@
-# Hi, I'm Erin 👋
+# Hi, I'm Erin (二瑜) 👋
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/angezhng-arch/angezhng-arch/main/assets/hero-banner.svg" alt="Erin Workspace" />
 </p>
+
+<p align="center"><sub>Erin（二瑜）· AI Product Manager &amp; FDE</sub></p>
 
 I moved from computer science and 5+ years of short-form video & e-commerce operations into AI product building.  
 I work as an AI Product Manager and Forward Deployed Engineer (FDE).  
